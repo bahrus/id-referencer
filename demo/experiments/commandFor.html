@@ -9,8 +9,14 @@
     <button commandfor="my-div" command="--hide">Hide</button>
     <button commandfor="my-div" command="--show">Show</button>
     <div id="my-div">hello</div>
+    <input id="a">
+    <input id="b">
+    <input id="c">
+    <output for="a b c d"></output>
+    <div aria-labelledby="my-div"></div>
     <script>
         self['my-div'].addEventListener('command', e => {
+            console.log(e.bubbles);
             switch(e.command){
                 case '--hide':
                     e.target.setAttribute('hidden', '');
@@ -20,7 +26,7 @@
                     break;
 
             }
-        })
+        });
     </script>
 </body>
 </html>
