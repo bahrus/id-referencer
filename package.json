@@ -21,7 +21,7 @@
     "safari": "npx playwright wk http://localhost:8000"
   },
   "devDependencies": {
-    "@playwright/test": "1.62.1",
-    "spa-ssi": "0.0.27"
+    "@playwright/test": "1.65.1",
+    "spa-ssi": "0.0.32"
   }
 }
